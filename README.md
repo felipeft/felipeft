@@ -1,28 +1,38 @@
 <a href="https://felipeft.github.io/"><img src="assets/feitosa-en.svg" width="100%" alt="Felipe Feitosa · Data Engineer"></a>
 
-**English** · [Português](README.pt-BR.md)　 / 　[Portfolio](https://felipeft.github.io/) · [LinkedIn](https://www.linkedin.com/in/felipe-ft/) · [Email](mailto:felipeflw11@gmail.com)
+<p align="right"><strong>English</strong> · <a href="README.pt-BR.md">Português</a></p>
 
-I’m from Ceará, Brazil, and I hold a Computer Engineering degree from the Federal University of Ceará. At Supremus Service, I build software for managing repair jobs. My projects here focus on data engineering.
+<h2>Hey, I’m Felipe 👋</h2>
 
-## If the price changes tomorrow, what did yesterday’s order cost?
+<p>I’m a <strong>data engineer from Ceará, Brazil</strong>. I studied Computer Engineering at the Federal University of Ceará, where I spent the last stretch of my degree trying to tell electrical appliances apart by the signals they produced.</p>
 
-That question shaped how I designed [Hungry Foods](https://github.com/felipeft/hungry-foods-erp-database), an ERP database for a fictional food distributor.
+<p>These days I spend more time with SQL than with waveforms. I design tables, bring data in from APIs and automate the work that goes into reports. I especially like the detective work when two reports disagree on a number.</p>
 
-In my model, `products.unit_price` holds the current catalogue price. A second field, `order_details.unit_price`, records the price at the time of sale. The discount lives on the same line item. That lets me reconstruct an old bill even after the catalogue changes.
+<p>My first question is usually <strong>“What does one row represent?”</strong> An order and an item on that order can look awfully similar until you start adding up the shipping costs.</p>
 
-I’ve reviewed all 12 tables through third normal form. I’m now working on the physical design for PostgreSQL.
+<h2>My toolbox</h2>
 
-[View the model](https://github.com/felipeft/hungry-foods-erp-database/blob/main/docs/diagrams/logical-data-model.drawio.png) · [Read the normalisation review](https://github.com/felipeft/hungry-foods-erp-database/blob/main/docs/normalization-review.md)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tools-2.svg">
+  <img src="assets/tools-4.svg" width="100%" alt="Python, PostgreSQL, SQL Server, Pandas, NumPy, Jupyter, scikit-learn, Streamlit, FastAPI, Docker, Git, Linux">
+</picture>
 
-## Other work
+<p><strong>On a typical day</strong> I use Python and Pandas to clean up incoming data, SQL to check what changed and Power BI to explore the results. I also work with dimensional models, ETL pipelines and DAX.</p>
 
-**[SQL Data Warehouse](https://github.com/felipeft/sql-data-warehouse-project)**　·　[Open dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGFkNjQ2ZDctOWE3Ni00MGI2LWJmYWMtYmJiOTZhNzRlYTU3IiwidCI6ImQzOGYwZDk4LWNhZjMtNDMwOS04YzY3LTllNGViNzY3ZTkwYyJ9)  
-I started with a SQL Server course project that combines CRM and ERP data. I added a Power BI semantic model and DAX measures to track sales, orders and average order value.
+<img src="assets/study-en.svg" width="100%" alt="What I’m studying">
 
-**[Countries Data Pipeline](https://github.com/felipeft/countries-data-pipeline)**  
-I wrote a Python pipeline that pages through an API, flattens the JSON with Pandas and produces a CSV for country comparisons.
+<p><strong>PostgreSQL</strong> · I’m working through physical database design. Which rules belong in a constraint? When does an index earn its keep?</p>
 
-**[Electrical load identification](https://github.com/felipeft/tcc_nilm_identification)**　·　Undergraduate thesis  
-Can you recognise an appliance by its electrical signature? I used Fourier and wavelet transforms to extract features from current and voltage readings, then trained a Random Forest classifier.
+<p><strong>Machine learning &amp; MLOps</strong> · I’m interested in what happens after training. If I run the same experiment next month, can I tell which data, code and parameters produced that result?</p>
 
-I’ve also worked on [late deliveries at Olist](https://github.com/felipeft/Brazillian_e-commerce) and [NBA player stats](https://github.com/felipeft/nba_stat_predictor).
+<details>
+<summary><strong>A little more about my engineering background</strong></summary>
+
+<p>Before I got into data engineering, I worked on renewable energy research at UFC in the interior of Ceará. We explored how piezoelectric cells could turn footsteps on a floor into electricity. That’s one reason I still have a soft spot for embedded systems and signal processing.</p>
+</details>
+
+<h2>Say hello</h2>
+
+<p>If you’ve ever had to explain three shipping charges on a single order, I’d love to hear how you caught it.</p>
+
+<p><a href="https://felipeft.github.io/"><img src="assets/portfolio-en.svg" width="132" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/felipe-ft/"><img src="assets/linkedin.svg" width="132" alt="LinkedIn"></a> <a href="https://www.kaggle.com/felipeft"><img src="assets/kaggle.svg" width="132" alt="Kaggle"></a> <a href="mailto:felipeflw11@gmail.com"><img src="assets/email-en.svg" width="132" alt="Email"></a></p>

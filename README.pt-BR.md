@@ -1,28 +1,38 @@
-<a href="https://felipeft.github.io/"><img src="assets/feitosa-pt.svg" width="100%" alt="Felipe Feitosa · Engenharia de dados"></a>
+<a href="https://felipeft.github.io/"><img src="assets/feitosa-pt.svg" width="100%" alt="Felipe Feitosa · Engenheiro de Dados"></a>
 
-[English](README.md) · **Português**　 / 　[Portfólio](https://felipeft.github.io/) · [LinkedIn](https://www.linkedin.com/in/felipe-ft/) · [E-mail](mailto:felipeflw11@gmail.com)
+<p align="right"><a href="README.md">English</a> · <strong>Português</strong></p>
 
-Sou do Ceará e me formei em Engenharia de Computação na Universidade Federal do Ceará. Na Supremus Service, desenvolvo uma plataforma de gestão de assistência técnica. Aqui, o foco é engenharia de dados.
+<h2>Opa, eu sou o Felipe 👋</h2>
 
-## Se o preço mudar amanhã, quanto custou o pedido de ontem?
+<p>Sou <strong>engenheiro de dados</strong>, do Ceará, formado em Engenharia de Computação pela Universidade Federal do Ceará. Passei a reta final da graduação tentando descobrir qual aparelho estava ligado só pelos sinais de corrente e tensão.</p>
 
-Essa é uma das perguntas que guiaram a modelagem do [Hungry Foods](https://github.com/felipeft/hungry-foods-erp-database), um ERP fictício para uma distribuidora de alimentos.
+<p>Hoje passo mais tempo com SQL do que com formas de onda. Modelo tabelas, integro dados de APIs e automatizo a preparação de relatórios. Gosto especialmente da investigação que começa quando dois relatórios dão números diferentes.</p>
 
-No meu modelo, `products.unit_price` guarda o preço de catálogo. Já `order_details.unit_price` registra o preço na hora da venda. O desconto também fica no item. Assim, dá para refazer a conta de um pedido antigo mesmo depois de um reajuste.
+<p>Minha primeira pergunta costuma ser <strong>“O que cada linha representa?”</strong> Um pedido e um item desse pedido parecem quase a mesma coisa até alguém somar o frete três vezes.</p>
 
-Concluí a revisão das 12 tabelas até a terceira forma normal. Agora estou preparando o modelo físico para PostgreSQL.
+<h2>Minha toolbox</h2>
 
-[Ver o diagrama](https://github.com/felipeft/hungry-foods-erp-database/blob/main/docs/diagrams/logical-data-model.drawio.png) · [Ler a revisão de normalização](https://github.com/felipeft/hungry-foods-erp-database/blob/main/docs/normalization-review.md)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tools-2.svg">
+  <img src="assets/tools-4.svg" width="100%" alt="Python, PostgreSQL, SQL Server, Pandas, NumPy, Jupyter, scikit-learn, Streamlit, FastAPI, Docker, Git, Linux">
+</picture>
 
-## Outros projetos
+<p><strong>No dia a dia</strong>, uso Python e Pandas para tratar os dados que chegam, SQL para conferir o que mudou e Power BI para explorar os resultados. Também trabalho com modelagem dimensional, pipelines ETL e DAX.</p>
 
-**[SQL Data Warehouse](https://github.com/felipeft/sql-data-warehouse-project)**　·　[Ver painel](https://app.powerbi.com/view?r=eyJrIjoiOGFkNjQ2ZDctOWE3Ni00MGI2LWJmYWMtYmJiOTZhNzRlYTU3IiwidCI6ImQzOGYwZDk4LWNhZjMtNDMwOS04YzY3LTllNGViNzY3ZTkwYyJ9)  
-Parti de um projeto de estudo em SQL Server que integra dados de CRM e ERP. Acrescentei um modelo semântico e medidas DAX para analisar vendas, pedidos e ticket médio no Power BI.
+<img src="assets/study-pt.svg" width="100%" alt="O que estou estudando">
 
-**[Countries Data Pipeline](https://github.com/felipeft/countries-data-pipeline)**  
-Escrevi um pipeline em Python que percorre as páginas de uma API, normaliza o JSON com Pandas e gera um CSV para comparar países.
+<p><strong>PostgreSQL</strong> · Estou me aprofundando na modelagem física. Quais regras dá para garantir com uma restrição no banco? Quando o ganho de uma consulta compensa o custo de manter um índice?</p>
 
-**[Identificação de cargas elétricas](https://github.com/felipeft/tcc_nilm_identification)**　·　TCC na UFC  
-Dá para identificar um aparelho pelo sinal elétrico? No meu TCC, usei medições de corrente e tensão, transformadas de Fourier e wavelets para treinar um classificador Random Forest.
+<p><strong>Machine learning e MLOps</strong> · Tenho curiosidade pelo que acontece depois do treino. Se eu repetir um experimento daqui a um mês, vou conseguir identificar os dados, o código e os parâmetros que deram aquele resultado?</p>
 
-Também trabalhei com [atrasos nas entregas da Olist](https://github.com/felipeft/Brazillian_e-commerce) e [estatísticas de jogadores da NBA](https://github.com/felipeft/nba_stat_predictor).
+<details>
+<summary><strong>Um pouco do meu lado engenheiro de computação</strong></summary>
+
+<p>Antes de trabalhar com dados, participei de projetos de extensão da UFC no sertão central do Ceará. Uma das ideias era usar células piezoelétricas para transformar passos sobre um piso em energia elétrica. Até hoje tenho um carinho especial por sistemas embarcados e processamento de sinais.</p>
+</details>
+
+<h2>Vamos conversar?</h2>
+
+<p>Se você já precisou explicar três fretes em um pedido só, quero saber como descobriu o erro.</p>
+
+<p><a href="https://felipeft.github.io/"><img src="assets/portfolio-pt.svg" width="132" alt="Portfólio"></a> <a href="https://www.linkedin.com/in/felipe-ft/"><img src="assets/linkedin.svg" width="132" alt="LinkedIn"></a> <a href="https://www.kaggle.com/felipeft"><img src="assets/kaggle.svg" width="132" alt="Kaggle"></a> <a href="mailto:felipeflw11@gmail.com"><img src="assets/email-pt.svg" width="132" alt="E-mail"></a></p>
